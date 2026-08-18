@@ -8,7 +8,7 @@ This architecture shows how the Microsoft Frontier ecosystem brings the full age
 
 ## “Build in GitHub. Run and optimize in Foundry. Reach users in M365, Teams, and everywhere work gets done.”
 
-# Operating Azure DevOps with the Remote MCP Server
+# 1. Operating Azure DevOps with the Remote MCP Server
 
 The Azure DevOps Remote MCP Server changes the DevOps assistant experience from “answering questions about DevOps” to “working directly with DevOps systems.”
 
@@ -150,7 +150,7 @@ ___Azure DevOps repo + pipeline + logs___
 
 In this architecture, GitHub Copilot connects to the Azure DevOps Remote MCP Server and can operate against Azure DevOps without leaving the developer environment. The Azure DevOps Remote MCP doc lists supported environments including Visual Studio with GitHub Copilot, Visual Studio, GitHub Copilot CLI, the GitHub Copilot app, Microsoft Foundry, and Microsoft Copilot Studio.
 
-# Video Tutorials:
+# 2. Video Tutorials:
 * https://github.com/fshahnewaz10/ado-mcp-pipeline-demo/tree/main/docs
 
 
