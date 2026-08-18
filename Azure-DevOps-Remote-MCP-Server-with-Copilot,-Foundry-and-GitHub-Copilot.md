@@ -153,4 +153,7 @@ In this architecture, GitHub Copilot connects to the Azure DevOps Remote MCP Ser
 # 2. Video Tutorials:
 * https://github.com/fshahnewaz10/ado-mcp-pipeline-demo/tree/main/docs
 
+# 3. Code Repository:
+* https://github.com/[fshahnewaz10/ado-mcp-pipeline-demo](https://github.com/fshahnewaz10/ado-mcp-pipeline-demo)
+
 
