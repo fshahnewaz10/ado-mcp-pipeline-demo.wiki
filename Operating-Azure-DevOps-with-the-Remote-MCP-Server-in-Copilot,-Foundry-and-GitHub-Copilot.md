@@ -67,7 +67,7 @@ This walkthrough covers:
   },
   "inputs": []
 }
-
+```
 
 Diagram 1. How the pieces connect: your editor, Entra, the hosted endpoint, and your project.
 <img width="900" height="506" alt="image" src="https://github.com/user-attachments/assets/2a775927-e905-42ee-87ec-a5aa583129e7" />
