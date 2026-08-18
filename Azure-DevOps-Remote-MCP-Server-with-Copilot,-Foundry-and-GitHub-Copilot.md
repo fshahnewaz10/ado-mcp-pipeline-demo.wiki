@@ -150,10 +150,10 @@ ___Azure DevOps repo + pipeline + logs___
 
 In this architecture, GitHub Copilot connects to the Azure DevOps Remote MCP Server and can operate against Azure DevOps without leaving the developer environment. The Azure DevOps Remote MCP doc lists supported environments including Visual Studio with GitHub Copilot, Visual Studio, GitHub Copilot CLI, the GitHub Copilot app, Microsoft Foundry, and Microsoft Copilot Studio.
 
-# 2. Video Tutorials:
+# 2. Video Tutorials
 * https://github.com/fshahnewaz10/ado-mcp-pipeline-demo/tree/main/docs
 
-# 3. Code Repository:
-* https://github.com/[fshahnewaz10/ado-mcp-pipeline-demo](https://github.com/fshahnewaz10/ado-mcp-pipeline-demo)
+# 3. Code Repository
+* https://github.com/fshahnewaz10/ado-mcp-pipeline-demo.git
 
 
