@@ -118,7 +118,7 @@ Use Copilot Studio when the agent should be available to broader teams, not just
 
 Copilot Studio can connect an agent to an MCP server using the MCP onboarding wizard, and the agent can then use tools and resources exposed by that MCP server. Connect your agent to an existing Model Context Protocol (MCP) server - Microsoft Copilot Studio | Microsoft Learn says Copilot Studio supports connecting an existing MCP server through the MCP onboarding wizard and supports Streamable transport
 
-<img width="1000" height="500" alt="444" src="https://github.com/user-attachments/assets/49f4c77f-bc8f-4f95-b431-ac6697ef51da" />
+<img width="900" height="500" alt="444" src="https://github.com/user-attachments/assets/49f4c77f-bc8f-4f95-b431-ac6697ef51da" />
 
 
 
