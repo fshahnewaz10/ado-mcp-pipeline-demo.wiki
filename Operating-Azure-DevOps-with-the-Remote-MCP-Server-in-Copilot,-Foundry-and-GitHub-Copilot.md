@@ -2,7 +2,7 @@ Welcome to the ado-mcp-pipeline-demo wiki!
 
 Frontier DevOps: Build in GitHub, Govern in Foundry, Work in Microsoft 365, Execute in Azure DevOps. A Frontier DevOps pattern where GitHub is the build surface, Foundry is the agent runtime and governance layer, Microsoft 365 is the user experience, and Azure DevOps is the execution system of record.
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/e423cb8a-2554-438f-af0e-6dee55ee6336" />
+<img width="1200" height="800" alt="image" src="https://github.com/user-attachments/assets/e423cb8a-2554-438f-af0e-6dee55ee6336" />
 
 This architecture shows how the Microsoft Frontier ecosystem brings the full agent lifecycle together: developers build where they already work with GitHub and GitHub Copilot, agents run and are evaluated in Microsoft Foundry, users access the experience through Microsoft 365 Copilot and Copilot Studio, and Azure DevOps remains the governed engineering system of record for repos, pipelines, logs, artifacts, and delivery execution. This aligns with the Microsoft Agent Platform framing of 
 
@@ -99,6 +99,8 @@ Use Foundry when the goal is not just a local developer assistant, but a managed
 
 Foundry supports remote MCP servers from the Add Tools catalog, and the Azure DevOps MCP Server can be added by connecting an Azure DevOps organization and choosing which Azure DevOps tools to expose to the agent. Connect agents to MCP server endpoints - Microsoft Foundry | Microsoft Learn states that Azure DevOps MCP Server is available through the Foundry Add Tools catalog, where users enter the Azure DevOps organization name, connect, and choose which tools to expose.
 
+<img width="1673" height="900" alt="333" src="https://github.com/user-attachments/assets/720dd95d-c342-44cb-acee-222822e98e0a" />
+
 ## Copilot M365
 
 Copilot Studio business-facing agent builder and M365 entry path
@@ -116,6 +118,9 @@ Use Copilot Studio when the agent should be available to broader teams, not just
 
 Copilot Studio can connect an agent to an MCP server using the MCP onboarding wizard, and the agent can then use tools and resources exposed by that MCP server. Connect your agent to an existing Model Context Protocol (MCP) server - Microsoft Copilot Studio | Microsoft Learn says Copilot Studio supports connecting an existing MCP server through the MCP onboarding wizard and supports Streamable transport
 
+<img width="1178" height="666" alt="444" src="https://github.com/user-attachments/assets/49f4c77f-bc8f-4f95-b431-ac6697ef51da" />
+
+
 
 ## GitHub Copilot
 
@@ -131,6 +136,9 @@ Use it when the developer is already in:
 * repo context
 * code edit/debug loop
 
+<img width="2153" height="1449" alt="22" src="https://github.com/user-attachments/assets/5779d2f2-f0d8-4b75-aaff-3fe3126dc3ac" />
+
+
 ___Developer in VS Code / Visual Studio___
         ___↓___
 ___GitHub Copilot agent mode___
@@ -138,6 +146,7 @@ ___GitHub Copilot agent mode___
 ___Azure DevOps Remote MCP Server___
         ___↓___
 ___Azure DevOps repo + pipeline + logs___
+
 
 In this architecture, GitHub Copilot connects to the Azure DevOps Remote MCP Server and can operate against Azure DevOps without leaving the developer environment. The Azure DevOps Remote MCP doc lists supported environments including Visual Studio with GitHub Copilot, Visual Studio, GitHub Copilot CLI, the GitHub Copilot app, Microsoft Foundry, and Microsoft Copilot Studio.
 
