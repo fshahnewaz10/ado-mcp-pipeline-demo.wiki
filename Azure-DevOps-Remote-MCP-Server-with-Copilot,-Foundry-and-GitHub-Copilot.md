@@ -2,7 +2,7 @@ Welcome to the ado-mcp-pipeline-demo wiki!
 
 Frontier DevOps: Build in GitHub, Govern in Foundry, Work in Microsoft 365, Execute in Azure DevOps. A Frontier DevOps pattern where GitHub is the build surface, Foundry is the agent runtime and governance layer, Microsoft 365 is the user experience, and Azure DevOps is the execution system of record.
 
-<img width="1000" height="700" alt="image" src="https://github.com/user-attachments/assets/e423cb8a-2554-438f-af0e-6dee55ee6336" />
+<img width="950" height="600" alt="image" src="https://github.com/user-attachments/assets/e423cb8a-2554-438f-af0e-6dee55ee6336" />
 
 This architecture shows how the Microsoft Frontier ecosystem brings the full agent lifecycle together: developers build where they already work with GitHub and GitHub Copilot, agents run and are evaluated in Microsoft Foundry, users access the experience through Microsoft 365 Copilot and Copilot Studio, and Azure DevOps remains the governed engineering system of record for repos, pipelines, logs, artifacts, and delivery execution. This aligns with the Microsoft Agent Platform framing of 
 
